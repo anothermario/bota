@@ -1028,3 +1028,4 @@ timestamp,symbol,interval,data_bars,live_net_pct,live_pf,live_trades,live_max_dd
 2026-11-28 12:10,ETCUSDT,15m,5000,-10.64,0.555,64,-1186.67,-4.19,0.561,28,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.5, ""don_len"": 20, ""chand_len"": 26}"
 2026-11-28 16:07,ETCUSDT,15m,5000,-10.95,0.541,64,-1182.57,-4.49,0.528,26,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.5, ""don_len"": 20, ""chand_len"": 26}"
 2026-11-28 20:07,ETCUSDT,15m,5000,-10.89,0.543,63,-1183.38,-4.18,0.55,27,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.5, ""don_len"": 20, ""chand_len"": 26}"
+2026-11-29 00:21,ETCUSDT,15m,5000,-9.78,0.589,64,-1183.38,-2.13,0.745,26,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.5, ""don_len"": 20, ""chand_len"": 26}"
