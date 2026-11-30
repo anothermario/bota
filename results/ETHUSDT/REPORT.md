@@ -1,6 +1,6 @@
 # Finetune report -- ETHUSDT 15m
 
-_Last run (UTC): 2026-11-30 04:09_
+_Last run (UTC): 2026-11-30 08:12_
 
 ## Current params (live)
 
@@ -25,7 +25,7 @@ _Last run (UTC): 2026-11-30 04:09_
 ## Latest cycle
 
 - Current-params net profit (full sample): **-12.79%**, PF 0.483, 71 trades, max DD -1474.05
-- Optimizer out-of-sample: net **-10.13%**, PF 0.1, 25 trades
+- Optimizer out-of-sample: net **-11.01%**, PF 0.092, 25 trades
 - Decision: **kept current params**
 
 ![equity curve](equity_curve.png)
@@ -34,7 +34,6 @@ _Last run (UTC): 2026-11-30 04:09_
 
 | time (UTC) | data bars | live net% | live PF | OOS net% | OOS PF | accepted |
 |---|---|---|---|---|---|---|
-| 2026-11-28 16:07 | 5000 | -11.07 | 0.539 | -7.82 | 0.322 | False |
 | 2026-11-28 20:07 | 5000 | -11.07 | 0.539 | -7.96 | 0.318 | False |
 | 2026-11-29 00:21 | 5000 | -11.06 | 0.539 | -6.66 | 0.362 | False |
 | 2026-11-29 04:08 | 5000 | -11.07 | 0.539 | -6.66 | 0.362 | False |
@@ -44,3 +43,4 @@ _Last run (UTC): 2026-11-30 04:09_
 | 2026-11-29 20:07 | 5000 | -12.08 | 0.497 | -6.7 | 0.368 | False |
 | 2026-11-30 00:21 | 5000 | -12.79 | 0.483 | -10.13 | 0.1 | False |
 | 2026-11-30 04:09 | 5000 | -12.79 | 0.483 | -10.13 | 0.1 | False |
+| 2026-11-30 08:12 | 5000 | -12.79 | 0.483 | -11.01 | 0.092 | False |
