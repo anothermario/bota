@@ -1,9 +1,9 @@
 # Finetune index -- 15m
 
-_Last run (UTC): 2026-12-02 20:12_
+_Last run (UTC): 2026-12-03 23:52_
 
 | symbol | bars | live net% | live PF | OOS net% | OOS PF | trades | accepted | report |
 |---|---|---|---|---|---|---|---|---|
-| BTCUSDT | 5000 | -9.78 | 0.628 | -5.79 | 0.339 | 22 | False | [BTCUSDT](BTCUSDT/REPORT.md) |
-| ETHUSDT | 5000 | -11.82 | 0.514 | -9.07 | 0.16 | 25 | False | [ETHUSDT](ETHUSDT/REPORT.md) |
-| ETCUSDT | 5000 | -8.74 | 0.625 | -2.52 | 0.616 | 25 | False | [ETCUSDT](ETCUSDT/REPORT.md) |
+| BTCUSDT | 5000 | -8.97 | 0.659 | -4.91 | 0.455 | 24 | False | [BTCUSDT](BTCUSDT/REPORT.md) |
+| ETHUSDT | 5000 | -11.27 | 0.506 | -8.16 | 0.333 | 28 | False | [ETHUSDT](ETHUSDT/REPORT.md) |
+| ETCUSDT | 5000 | -9.29 | 0.586 | -0.68 | 0.847 | 20 | False | [ETCUSDT](ETCUSDT/REPORT.md) |
