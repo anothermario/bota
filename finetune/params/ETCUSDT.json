@@ -9,7 +9,7 @@
   "don_len": 30,
   "atr_len": 14,
   "atr_mult": 3.5,
-  "chand_len": 26,
+  "chand_len": 18,
   "risk_pct": 1.0,
   "allow_short": true
 }
