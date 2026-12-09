@@ -1,6 +1,6 @@
 # Finetune report -- BTCUSDT 15m
 
-_Last run (UTC): 2026-12-08 23:08_
+_Last run (UTC): 2026-12-09 09:47_
 
 ## Current params (live)
 
@@ -24,8 +24,8 @@ _Last run (UTC): 2026-12-08 23:08_
 
 ## Latest cycle
 
-- Current-params net profit (full sample): **-10.42%**, PF 0.639, 78 trades, max DD -1231.83
-- Optimizer out-of-sample: net **-5.42%**, PF 0.441, 22 trades
+- Current-params net profit (full sample): **-9.67%**, PF 0.658, 76 trades, max DD -1242.2
+- Optimizer out-of-sample: net **-7.21%**, PF 0.355, 24 trades
 - Decision: **kept current params**
 
 ![equity curve](equity_curve.png)
@@ -34,7 +34,6 @@ _Last run (UTC): 2026-12-08 23:08_
 
 | time (UTC) | data bars | live net% | live PF | OOS net% | OOS PF | accepted |
 |---|---|---|---|---|---|---|
-| 2026-12-04 22:59 | 5000 | -9.41 | 0.649 | -4.87 | 0.46 | False |
 | 2026-12-05 06:08 | 5000 | -8.18 | 0.701 | -3.35 | 0.627 | False |
 | 2026-12-05 16:49 | 5000 | -9.74 | 0.651 | -3.88 | 0.605 | False |
 | 2026-12-06 01:29 | 5000 | -9.74 | 0.651 | -3.61 | 0.633 | False |
@@ -44,3 +43,4 @@ _Last run (UTC): 2026-12-08 23:08_
 | 2026-12-07 21:26 | 5000 | -9.71 | 0.655 | -6.64 | 0.388 | False |
 | 2026-12-08 09:55 | 5000 | -9.93 | 0.65 | -6.64 | 0.388 | False |
 | 2026-12-08 23:08 | 5000 | -10.42 | 0.639 | -5.42 | 0.441 | False |
+| 2026-12-09 09:47 | 5000 | -9.67 | 0.658 | -7.21 | 0.355 | False |
