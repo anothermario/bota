@@ -1075,3 +1075,4 @@ timestamp,symbol,interval,data_bars,live_net_pct,live_pf,live_trades,live_max_dd
 2026-12-18 17:25,ETHUSDT,15m,5000,-6.47,0.77,88,-1050.92,1.19,1.151,27,True,"{""er_thresh"": 0.3, ""atr_mult"": 3.5, ""don_len"": 15, ""chand_len"": 26}"
 2026-12-18 23:21,ETHUSDT,15m,5000,-6.47,0.77,88,-1050.9,1.21,1.154,26,True,"{""er_thresh"": 0.3, ""atr_mult"": 3.5, ""don_len"": 15, ""chand_len"": 26}"
 2026-12-19 03:56,ETHUSDT,15m,5000,-4.92,0.825,89,-1050.92,3.21,1.424,26,True,"{""er_thresh"": 0.3, ""atr_mult"": 3.5, ""don_len"": 15, ""chand_len"": 26}"
+2026-12-19 09:54,ETHUSDT,15m,5000,-4.58,0.837,90,-1050.85,3.59,1.473,27,True,"{""er_thresh"": 0.3, ""atr_mult"": 3.5, ""don_len"": 15, ""chand_len"": 26}"
