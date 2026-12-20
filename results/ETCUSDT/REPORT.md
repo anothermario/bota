@@ -1,6 +1,6 @@
 # Finetune report -- ETCUSDT 15m
 
-_Last run (UTC): 2026-12-19 22:47_
+_Last run (UTC): 2026-12-20 03:45_
 
 ## Current params (live)
 
@@ -9,13 +9,13 @@ _Last run (UTC): 2026-12-19 22:47_
   "er_len": 20,
   "kama_fast": 2,
   "kama_slow": 30,
-  "er_thresh": 0.35,
+  "er_thresh": 0.25,
   "use_adx": true,
   "adx_len": 14,
   "adx_thresh": 20.0,
   "don_len": 30,
   "atr_len": 14,
-  "atr_mult": 3.5,
+  "atr_mult": 3.0,
   "chand_len": 26,
   "risk_pct": 1.0,
   "allow_short": true
@@ -24,8 +24,8 @@ _Last run (UTC): 2026-12-19 22:47_
 
 ## Latest cycle
 
-- Current-params net profit (full sample): **2.0%**, PF 1.116, 59 trades, max DD -706.44
-- Optimizer out-of-sample: net **8.32%**, PF 4.774, 16 trades
+- Current-params net profit (full sample): **1.93%**, PF 1.112, 59 trades, max DD -706.22
+- Optimizer out-of-sample: net **6.37%**, PF 2.1, 21 trades
 - Decision: **PROMOTED new params**
 
 ![equity curve](equity_curve.png)
@@ -34,7 +34,6 @@ _Last run (UTC): 2026-12-19 22:47_
 
 | time (UTC) | data bars | live net% | live PF | OOS net% | OOS PF | accepted |
 |---|---|---|---|---|---|---|
-| 2026-12-17 14:52 | 5000 | -2.58 | 0.869 | 5.32 | 2.195 | True |
 | 2026-12-17 20:18 | 5000 | -3.38 | 0.834 | 5.55 | 2.984 | True |
 | 2026-12-18 04:00 | 5000 | -1.64 | 0.913 | 3.64 | 1.8 | True |
 | 2026-12-18 10:27 | 5000 | -2.76 | 0.861 | 4.47 | 2.179 | True |
@@ -44,3 +43,4 @@ _Last run (UTC): 2026-12-19 22:47_
 | 2026-12-19 09:54 | 5000 | -1.81 | 0.929 | 4.75 | 2.601 | True |
 | 2026-12-19 16:33 | 5000 | 2.57 | 1.15 | 8.33 | 4.891 | True |
 | 2026-12-19 22:47 | 5000 | 2.0 | 1.116 | 8.32 | 4.774 | True |
+| 2026-12-20 03:45 | 5000 | 1.93 | 1.112 | 6.37 | 2.1 | True |
