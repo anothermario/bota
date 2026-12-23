@@ -1087,3 +1087,4 @@ timestamp,symbol,interval,data_bars,live_net_pct,live_pf,live_trades,live_max_dd
 2026-12-22 01:58,ETCUSDT,15m,5000,6.33,1.276,72,-594.06,6.16,2.133,19,True,"{""er_thresh"": 0.25, ""atr_mult"": 3.0, ""don_len"": 30, ""chand_len"": 26}"
 2026-12-22 10:59,ETCUSDT,15m,5000,6.18,1.267,72,-526.66,5.25,1.835,20,True,"{""er_thresh"": 0.25, ""atr_mult"": 3.0, ""don_len"": 30, ""chand_len"": 26}"
 2026-12-22 18:46,ETCUSDT,15m,5000,5.12,1.209,73,-507.64,3.75,1.476,21,True,"{""er_thresh"": 0.25, ""atr_mult"": 3.0, ""don_len"": 30, ""chand_len"": 26}"
+2026-12-23 00:10,ETCUSDT,15m,5000,6.49,1.264,74,-507.64,5.88,1.817,21,True,"{""er_thresh"": 0.25, ""atr_mult"": 3.0, ""don_len"": 30, ""chand_len"": 26}"
