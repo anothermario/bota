@@ -1092,3 +1092,4 @@ timestamp,symbol,interval,data_bars,live_net_pct,live_pf,live_trades,live_max_dd
 2026-12-23 18:40,BTCUSDT,15m,5000,-8.52,0.708,77,-1248.56,-3.05,0.649,23,False,"{""er_thresh"": 0.35, ""atr_mult"": 3.5, ""don_len"": 30, ""chand_len"": 26}"
 2026-12-23 23:57,BTCUSDT,15m,5000,-8.91,0.697,78,-1243.18,-2.26,0.716,22,False,"{""er_thresh"": 0.35, ""atr_mult"": 3.5, ""don_len"": 30, ""chand_len"": 26}"
 2026-12-24 05:24,BTCUSDT,15m,5000,-8.37,0.712,77,-1250.62,-2.26,0.715,22,False,"{""er_thresh"": 0.35, ""atr_mult"": 3.5, ""don_len"": 30, ""chand_len"": 26}"
+2026-12-24 15:26,BTCUSDT,15m,5000,-6.99,0.757,77,-1256.56,-1.25,0.845,23,False,"{""er_thresh"": 0.35, ""atr_mult"": 3.5, ""don_len"": 30, ""chand_len"": 26}"
