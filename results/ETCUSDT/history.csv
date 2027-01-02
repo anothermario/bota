@@ -1119,3 +1119,4 @@ timestamp,symbol,interval,data_bars,live_net_pct,live_pf,live_trades,live_max_dd
 2027-01-01 12:11,ETCUSDT,15m,5000,2.07,1.075,79,-773.11,-2.61,0.73,25,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.5, ""don_len"": 30, ""chand_len"": 26}"
 2027-01-01 21:58,ETCUSDT,15m,5000,1.63,1.058,81,-766.09,-3.86,0.689,30,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.0, ""don_len"": 30, ""chand_len"": 26}"
 2027-01-02 04:56,ETCUSDT,15m,5000,3.72,1.134,81,-775.31,-1.87,0.835,29,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.0, ""don_len"": 30, ""chand_len"": 26}"
+2027-01-02 15:06,ETCUSDT,15m,5000,5.0,1.182,82,-778.43,-0.64,0.931,26,False,"{""er_thresh"": 0.25, ""atr_mult"": 3.5, ""don_len"": 30, ""chand_len"": 26}"
